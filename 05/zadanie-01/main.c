@@ -8,7 +8,7 @@ int main(){
     scanf("%s %s", liczba1, liczba2);
 
      if (liczba1[0]==liczba2[1] || liczba1[1]==liczba2[0]){
-        printf ("\n Liczby %s %s sa lustrzane \n", &liczba1, &liczba2);
+        printf ("\n Te liczby sa lustrzane \n");
     }
     else{
         printf("To nie sa liczby lustrzane");
